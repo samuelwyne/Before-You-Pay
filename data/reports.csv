@@ -1,0 +1,25 @@
+report_id,text,category
+R001,"Selected for a job, asked to pay a registration fee to a personal mobile money number",job_fee
+R002,"Recruiter says only paid applicants get interviews, send fee before Monday",job_fee
+R003,"Overseas job offer, agent asks for ticket and medical fee up front",job_fee
+R004,"Told I won a lucky draw, must send a processing fee to claim the prize",prize_advance_fee
+R005,"Free phone for being the 1000th visitor, pay delivery to receive it",prize_advance_fee
+R006,Caller says they are from mobile money and asks me to read out the code sent to my phone,otp_pin_theft
+R007,Message says my PIN expired and asks me to reply with old and new PIN,otp_pin_theft
+R008,SMS says my account will be closed unless I click a link and enter my password,account_phishing
+R009,Bank alert with a strange link asking me to verify my details to avoid suspension,account_phishing
+R010,Stranger says they sent money by mistake and begs me to send it back to their number,wrong_transfer
+R011,"Fake wrong transfer message, then caller pressures me to refund immediately",wrong_transfer
+R012,Message from an unknown number pretending to be my relative in trouble asking for money quickly,family_emergency
+R013,"Someone says they lost their phone and are in hospital, send money and keep it secret",family_emergency
+R014,Promise to double my money in a week if I send it to a mobile money agent,investment_doubling
+R015,"Group offering guaranteed daily profit from trading, deposit to join",investment_doubling
+R016,Loan approved but I must pay an insurance fee before receiving the money,loan_fee
+R017,"Loan without collateral, pay an application fee first",loan_fee
+R018,"Parcel held at the airport, pay a clearance fee to release it",parcel_customs
+R019,"Scholarship abroad offered, asked to pay a visa processing fee",scholarship_visa
+R020,Person claims to be a network agent and asks me to reverse a transaction using my code,impersonation_agent
+R021,Message pretending to be police or tax authority demanding payment to avoid arrest,authority_threat
+R022,"Online friend says they are sending a gift box, I only pay delivery",romance_gift
+R023,SMS says my SIM will be blocked unless I confirm my ID number and PIN,sim_threat
+R024,"Message says my electricity will be disconnected tonight, pay to a personal number",fake_utility
